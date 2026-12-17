@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "first-light",
+      "name": "First Light (jeu d'essai)",
+      "description": "Faux jeu pour tester le launcher. Il ne s'installe pas encore.",
+      "license": "Tous droits réservés",
+      "eula": "https://raw.githubusercontent.com/Leimmingz/orbit-catalog/main/EULA.md",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "channel": "beta",
+          "manifest": "https://github.com/Leimmingz/orbit-catalog/releases/download/first-light-v0.1.0/manifest.json",
+          "min_launcher": "0.1.0",
+          "notes": "Version factice pour l'étape 1.2"
+        }
+      ]
+    }
+  ]
+}
