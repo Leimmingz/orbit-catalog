@@ -5,6 +5,7 @@
       "id": "2026-12-18-bienvenue",
       "date": "2026-12-18",
       "game": "first-light",
+      "kind": "update",
       "title": "Le launcher a maintenant un Store et des actualités",
       "body": "Le Store liste les jeux du catalogue et met un jeu à la une. La Bibliothèque ne montre que les jeux installés.\n\nCette actualité est un exemple : les suivantes arriveront ici, depuis le catalogue."
     }
