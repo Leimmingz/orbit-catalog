@@ -5,7 +5,7 @@
     {
       "id": "first-light",
       "name": "First Light (jeu d'essai)",
-      "description": "Faux jeu pour tester le launcher. Il ne s'installe pas encore.",
+      "description": "Faux jeu pour tester le launcher.",
       "license": "Tous droits réservés",
       "eula": "https://raw.githubusercontent.com/Leimmingz/orbit-catalog/main/EULA.md",
       "versions": [
