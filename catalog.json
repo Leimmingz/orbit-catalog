@@ -15,6 +15,13 @@
           "manifest": "https://github.com/Leimmingz/orbit-catalog/releases/download/first-light-v0.1.0/manifest.json",
           "min_launcher": "0.1.0",
           "notes": "Version factice pour l'étape 1.2"
+        },
+        {
+          "version": "0.2.0",
+          "channel": "beta",
+          "manifest": "https://github.com/Leimmingz/orbit-catalog/releases/download/first-light-v0.2.0/manifest.json",
+          "min_launcher": "0.1.0",
+          "notes": "Le faux jeu se lance vraiment"
         }
       ]
     }
